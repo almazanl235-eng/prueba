@@ -1,0 +1,75 @@
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #e6e6fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, #6a1b9a, #9c27b0);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+}
+
+section {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.intro p {
+  font-size: 1.1em;
+  text-align: justify;
+}
+
+.tipos h2 {
+  color: #6a1b9a;
+}
+
+.tipos ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.tipos li {
+  margin-bottom: 10px;
+}
+
+.imagenes {
+  text-align: center;
+}
+
+.imagenes img {
+  width: 250px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px #00000033;
+  transition: transform 0.3s ease;
+}
+
+.imagenes img:hover {
+  transform: scale(1.05);
+}
+
+.conciencia h2 {
+  color: #9c27b0;
+  text-align: center;
+}
+
+.conciencia p {
+  font-size: 1.2em;
+  text-align: center;
+  font-weight: bold;
+  color: #444;
+}
